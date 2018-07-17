@@ -5,7 +5,7 @@ Pomo++ is a modern productivity application that allows users to accomplish task
 The primary audience for this application are students trying to beat procrastination by allowing them to plan and commit a small chunk of time to be focused, while rewarding them with short breaks in the process. In comparison to other productivity apps, Pomo++'s PomoTimer instills a sense of urgency to start on the task immediately as opposed to creating just a to-do list.
 ​
 ## Experience
-When a user opens the app, they are directed to a PLAN OF ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
+When a user opens the app, they are directed to an ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
 * user-defined category such as homework; health; chores etc.
 * priority
 * creation date
@@ -19,10 +19,18 @@ Users are able to filter using any of the aforementioned attributes, allowing fo
 * Pomo
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+* Main: Allows the user to see all planned tasks or add new tasks
+* Tasks: User can add tasks here while optionally adding a category
+* Category: User can define categories for their tasks, allowing them to better manage and prioritize tasks
+* Timer: Star of the show! This view kicks of the timer and allow the user to pause/start or stop PomoTimer
+* Graph: Provides the user with metrics on how they have been spending their time using Pomo++
 ​
 ## Controllers
-[What controllers will we need? What will they do?]
+* MainViewController
+* TaskViewController
+* CategoryViewController
+* TimerViewController
+* GraphViewController
 ​
 ## Other
 [Any other frameworks / things we will need? Helpers? Services?]
