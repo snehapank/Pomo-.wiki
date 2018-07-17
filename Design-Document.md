@@ -1,0 +1,49 @@
+# Pomo++
+Pomo++ is a modern productivity application that allows users to accomplish tasks in 25-minute time-boxed intervals, separated by short breaks. 
+​
+## Audience
+[Who cares/uses it? why?]
+The primary audience for this application are students trying to beat procrastination by allowing them to plan and commit a small chunk of time to be focused, while rewarding them with short breaks in the process. In comparison to other productivity apps, Pomo++'s PomoTimer instills a sense of urgency to start on the task immediately as opposed to creating just a to-do list.
+​
+## Experience
+When a user opens the app, they are directed to a PLAN OF ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
+* user-defined category such as homework; health; chores etc.
+* priority
+* creation date
+* due date
+Users are able to filter using any of the aforementioned attributes, allowing for greater control over their workflow.
+
+# Technical
+## Models
+[What data are we dealing with? What classes will we create for that data?]
+​
+## Views
+[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+​
+## Controllers
+[What controllers will we need? What will they do?]
+​
+## Other
+[Any other frameworks / things we will need? Helpers? Services?]
+​
+# Weekly Milestone
+## Week 4 - Usable Build
+[List of tasks needed to be complete before you can start user testing]
+- task 1
+- task 2
+- task 3
+- [...]
+​
+## Week 5 - Finish Features
+[List of tasks to complete the implementation of features]
+- task 1
+- task 2
+- task 3
+- [...]
+​
+## Week 6 - Polish
+[List of tasks needed to polish and ship to the app store]
+- task 1
+- task 2
+- task 3
+- [...]
