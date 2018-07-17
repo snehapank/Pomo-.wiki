@@ -2,7 +2,6 @@
 Pomo++ is a modern productivity application that allows users to accomplish tasks in 25-minute time-boxed intervals, separated by short breaks. 
 ​
 ## Audience
-[Who cares/uses it? why?]
 The primary audience for this application are students trying to beat procrastination by allowing them to plan and commit a small chunk of time to be focused, while rewarding them with short breaks in the process. In comparison to other productivity apps, Pomo++'s PomoTimer instills a sense of urgency to start on the task immediately as opposed to creating just a to-do list.
 ​
 ## Experience
