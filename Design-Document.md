@@ -14,7 +14,7 @@ Users are able to filter using any of the aforementioned attributes, allowing fo
 
 # Technical
 ## Models
-Core Data Models
+Core Data Models for:
 * Task
 * Category
 * Pomo
