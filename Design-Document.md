@@ -37,11 +37,10 @@ Users are able to filter using any of the aforementioned attributes, allowing fo
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-[List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+The following tasks need to be completed prior to testing:
+- Implement aforementioned View Controllers
+- Implement timer functionality
+- Identify and implement KPIs for the user
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
