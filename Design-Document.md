@@ -14,7 +14,9 @@ Users are able to filter using any of the aforementioned attributes, allowing fo
 
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+* Task
+* Category
+* Pomo
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
