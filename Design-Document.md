@@ -5,7 +5,8 @@ Pomo++ is a modern productivity application that allows users to accomplish task
 The primary audience for this application are students trying to beat procrastination by allowing them to plan and commit a small chunk of time to be focused, while rewarding them with short breaks in the process. In comparison to other productivity apps, Pomo++'s PomoTimer instills a sense of urgency to start on the task immediately as opposed to creating just a to-do list.
 ​
 ## Experience
-When a user opens the app, they are directed to an ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
+A user opens the app when they are trying to beat procrastination. They enter their task plan and start the task timer, so that they can conquer their tasks.
+Users are directed to an ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
 * user-defined category such as homework; health; chores etc.
 * priority
 * creation date
