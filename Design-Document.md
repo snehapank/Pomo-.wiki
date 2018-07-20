@@ -42,10 +42,10 @@ Core Data Models for:
 The following tasks need to be completed prior to testing:
 - Devise user flow
 - Identify
-* Storyboard elements
-* View Controllers
-* Data Models
-* Imports & Helper files
+* * Storyboard elements
+* * View Controllers
+* * Data Models
+* * Imports & Helper files
 ​
 ## Week 5 - Finish Features
 - Implement aforementioned View Controllers
