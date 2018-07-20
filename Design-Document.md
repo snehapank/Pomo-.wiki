@@ -40,19 +40,21 @@ Core Data Models for:
 # Weekly Milestone
 ## Week 4 - Usable Build
 The following tasks need to be completed prior to testing:
+- Devise user flow
+- Identify
+* Storyboard elements
+* View Controllers
+* Data Models
+* Imports & Helper files
+​
+## Week 5 - Finish Features
 - Implement aforementioned View Controllers
 - Implement timer functionality
 - Identify and implement KPIs for the user
-​
-## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
-​
+
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
+- Resolve known bugs
+- Update application based on user feedback
 - task 1
 - task 2
 - task 3
