@@ -62,5 +62,7 @@ Core Data Models for:
 - Update application based on user feedback
   * Rounded timer
   * Allow task picking on timer screen
+  * Make task title required
+  * Prevent user from entering a date in the past
 
 
