@@ -47,14 +47,20 @@ Core Data Models for:
   * Imports & Helper files
 ​
 ## Week 5 - Finish Features
-- Implement aforementioned View Controllers
+- Implement View Controllers
 - Implement timer functionality
-- Identify and implement KPIs for the user
+- Implement "breaks" functionality
 
 ## Week 6 - Polish
-- Resolve known bugs
+- Resolve known bugs:
+  * Add constraints to pause button
+  * Add auto layout
+  * Increase note text width
+  * Implement edit functionality
+  * Retract keyboard
+  * Fix squished controls on timer
 - Update application based on user feedback
-- task 1
-- task 2
-- task 3
-- [...]
+  * Rounded timer
+  * Allow task picking on timer screen
+
+
