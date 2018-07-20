@@ -6,7 +6,7 @@ The primary audience for this application are students trying to beat procrastin
 ​
 ## Experience
 A user opens the app when they are trying to beat procrastination. They enter their task plan and start the task timer, so that they can conquer their tasks.
-Users are directed to an ACTION page, where they create new tasks or review existing tasks. Each task has an associated:
+Users are directed to a tasks page, where they create new tasks or review existing tasks. Each task has an associated:
 * user-defined category such as homework; health; chores etc.
 * priority
 * creation date
@@ -23,9 +23,7 @@ Core Data Models for:
 ## Views
 * Main: Allows the user to see all planned tasks or add new tasks
 * Tasks: User can add tasks here while optionally adding a category
-* Category: User can define categories for their tasks, allowing them to better manage and prioritize tasks
 * Timer: Star of the show! This view kicks of the timer and allow the user to pause/start or stop PomoTimer
-* Graph: Provides the user with metrics on how they have been spending their time using Pomo++
 ​
 ## Controllers
 * MainViewController
@@ -65,5 +63,3 @@ Core Data Models for:
   * Allow task picking on timer screen
   * Make task title required
   * Prevent user from entering a date in the past
-
-
