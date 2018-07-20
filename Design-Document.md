@@ -42,7 +42,7 @@ Core Data Models for:
 The following tasks need to be completed prior to testing:
 - Devise user flow
 - Identify
- * Storyboard elements
+  * Storyboard elements
 * * View Controllers
 * * Data Models
 * * Imports & Helper files
