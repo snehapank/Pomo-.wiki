@@ -30,12 +30,13 @@ Core Data Models for:
 ## Controllers
 * MainViewController
 * TaskViewController
-* CategoryViewController
 * TimerViewController
-* GraphViewController
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+* Helpers
+  * PMSoundHelper
+* Extensions
+  * Storyboard+Utility
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
